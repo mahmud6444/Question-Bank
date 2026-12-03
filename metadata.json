@@ -1,0 +1,8 @@
+{
+  "name": "BCPS Question Bank & Exam Management System",
+  "description": "Clinical academic question bank, role-based exam builder wizard with double shuffling, psychometric tracking, Word/PDF export, exam archiving, and audit logging for medical boards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
